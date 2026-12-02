@@ -103,7 +103,7 @@ const orders = [
   }
 ];
 
-const targetId = 101;
+const targetId = 102;
 
 console.log(approveOrder(orders, targetId));
 

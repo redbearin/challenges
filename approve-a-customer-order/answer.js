@@ -99,6 +99,6 @@ const orders = [
   }
 ];
 
-const targetId = 101;
+const targetId = 102;
 
 document.getElementById('ans').textContent = JSON.stringify(approveOrder(orders, targetId));

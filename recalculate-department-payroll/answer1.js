@@ -99,7 +99,7 @@ const departments = [
   }
 ];
 
-const targetId = 102;
+const targetId = 101;
 
 console.log(recalculatePayroll(departments, targetId));
 
