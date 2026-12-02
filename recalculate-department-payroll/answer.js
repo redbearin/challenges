@@ -95,6 +95,6 @@ const departments = [
   }
 ];
 
-const targetId = 102;
+const targetId = 101;
 
 document.getElementById('ans').textContent = JSON.stringify(recalculatePayroll(departments, targetId));
