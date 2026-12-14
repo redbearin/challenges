@@ -8,7 +8,7 @@ const summarizeInventory = shipments => {
       totals.set(shipment.product, shipment.quantity);     
     }
   }
-  return totals;
+  return [...totals];
 };
 
 const shipments = [
@@ -20,4 +20,4 @@ const shipments = [
   { product: "Apples", quantity: 3 }
 ];
 
-document.getElementById('ans').textContent = summarizeInventory(shipments);
+document.getElementById('ans').textContent = JSON.stringify(summarizeInventory(shipments));
