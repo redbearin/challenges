@@ -13,7 +13,7 @@ const summarizeProductSales = sales => {
 const sales = [
   { product: "Apples", quantity: 10, unitPrice: 2 },
   { product: "Oranges", quantity: 5, unitPrice: 3 },
-  { product: "Apples", quantity: 6, unitPrice: 3 },
+  { product: "Apples", quantity: 7, unitPrice: 4 },
   { product: "Bananas", quantity: 8, unitPrice: 2 },
   { product: "Oranges", quantity: 8, unitPrice: 3 },
   { product: "Apples", quantity: 4, unitPrice: 2 }
